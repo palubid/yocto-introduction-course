@@ -1,0 +1,56 @@
+
+
+U-Boot 2026.10 (Dec 24 2026 - 15:06:07 +0000)
+
+DRAM:  948 MiB
+RPI 3 Model B+ (0xa020d3)
+Core:  87 devices, 13 uclasses, devicetree: board
+MMC:   mmc@7e202000: 0, mmcnr@7e300000: 1
+Loading Environment from FAT...Unable to read "uboot.env" from mmc0:1... 
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+
+starting USB...
+USB DWC2
+Bus usb@7e980000: 4 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 1Hit any key to stop autoboot: 0
+U-Boot> bdinfo
+boot_params = 0x0000000000000100
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000000000000
+-> size     = 0x000000003b400000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000000000000
+flashoffset = 0x0000000000000000
+baudrate    = 115200 bps
+relocaddr   = 0x000000003b354000
+reloc off   = 0x000000003b2d4000
+Build       = 64-bit
+current eth = lan78xx_eth
+ethaddr     = b8:27:eb:65:7f:c2
+IP addr     = <NULL>
+fdt_blob    = 0x000000003af47020
+Video       = fb active
+FB base     = 0x000000003eaf0000
+FB size     = 656x416x32
+lmb_dump_all:
+ memory.count = 0x1
+ memory[0][0x0-0x3b3fffff], 0x3b400000 bytes, flags: none
+ reserved.count = 0x3
+ reserved[0][0x0-0xfff], 0x1000 bytes, flags: no-overwrite
+ reserved[1][0x39f40000-0x39f46fff], 0x7000 bytes, flags: no-notify, no-overwrite
+ reserved[2][0x39f47010-0x3b3fffff], 0x14b8ff0 bytes, flags: no-overwrite
+devicetree  = board
+serial addr = 0x000000003f201000
+ width      = 0x0000000000000004
+ shift      = 0x0000000000000002
+ offset     = 0x0000000000000000
+ clock      = 0x0000000000000000
+arch_number = 0x0000000000000000
+TLB addr    = 0x000000003b3f0000
+irq_sp      = 0x000000003af47010
+sp start    = 0x000000003af47010
+Early malloc usage: 6a8 / 2000

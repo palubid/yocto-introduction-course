@@ -29,7 +29,8 @@ SD_MOUNT                  := /mnt/sdcard
 SD_MAX_GB                 := 32
 
 JOBS                      := $(shell nproc)
-U-BOOT_LOG                := $(ROOT_DIR)/uboot.log
+# Log file for U-Boot serial console with timestamp
+U-BOOT_LOG                := $(ROOT_DIR)/uboot_$(shell date +%Y%m%d_%H%M%S).log
 U-BOOT_BUILD              := $(ROOT_DIR)/build
 
 .PHONY: u-boot-build clone-repos format-sd mount-sd copy-firmware config clean-all clean-build clean-src run clean-run
@@ -113,7 +114,7 @@ copy-firmware: mount-sd config
 
 run:
 	echo "Connecting to serial console on /dev/ttyUSB0"
-	tio --log-file $(U-BOOT_LOG) /dev/ttyUSB0
+	tio -l --log-strip --log-file $(U-BOOT_LOG) /dev/ttyUSB0
 
 clean-all: clean-build clean-src clean-run
 
