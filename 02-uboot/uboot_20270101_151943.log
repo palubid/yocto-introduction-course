@@ -1,0 +1,20 @@
+
+
+U-Boot 2026.10 (Jan 01 2027 - 15:19:13 +0000)
+
+DRAM:  948 MiB
+RPI 3 Model B+ (0xa020d3)
+Core:  87 devices, 13 uclasses, devicetree: board
+MMC:   mmc@7e202000: 0, mmcnr@7e300000: 1
+Loading Environment from FAT...Unable to read "uboot.env" from mmc0:1... 
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+
+starting USB...
+USB DWC2
+Bus usb@7e980000: 4 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 0
+U-Boot> 
